@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script src="https://aframe.io/releases/1.3.0/aframe.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/donmccurdy/aframe-extras@v6.1.1/dist/aframe-extras.min.js"></script>
+    <script
+        src="https://cdn.jsdelivr.net/gh/n5ro/aframe-physics-system@v4.0.1/dist/aframe-physics-system.min.js"></script>
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <a-scene>
+        <a-camera wasd-controls-enabled="false">
+
+        </a-camera>
+        <a-assets>
+            <img id="Image1" src="Image one.jpg">
+            <img id="Image2" src="image two.jpg">
+            <img id="Imag32" src="image 3.jpg">
+            <img id="Image4" src="image four.jpg">
+            <img id="Image5" src="image five.jpg">
+        </a-assets>
+        <a-entity layer="src:#Image1;height:3;width:3" page-controls>
+        </a-entity>
+    </a-scene>
+</body>
+
+</html>
